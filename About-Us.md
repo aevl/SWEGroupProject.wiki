@@ -22,4 +22,5 @@ Audrey has worked on the Github.
 
 **Yunfei Yang**  
 Computer Science  
+Github: yyftfh  
 Yunfei has worked on the UI.  
