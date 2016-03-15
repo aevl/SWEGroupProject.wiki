@@ -1,0 +1,1 @@
+Some of the most frequently asked questions regarding our product: 
