@@ -1,1 +1,1 @@
-Some of the most frequently asked questions regarding our product: 
+Some of the most frequently asked questions regarding our project: 
