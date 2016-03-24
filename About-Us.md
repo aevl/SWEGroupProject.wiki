@@ -2,7 +2,7 @@ Our group includes:
 
 **Wesley Thompson** 
 Computer Science  
-Github: WesleyThompson  
+Github: Wesley Thompson  
 Wesley has worked on the database and back end thus far. 
 
 **Steven Snow**  
