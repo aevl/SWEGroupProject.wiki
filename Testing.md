@@ -1,6 +1,7 @@
 Unit Test Scenarios:
 
-1. Log in / out 
+1. Log in / out
+ 
     A. Entry into text boxes: 
         i. No username input, valid / invalid password
         ii. No password input, valid / invalid username
