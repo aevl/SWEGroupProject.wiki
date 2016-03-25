@@ -1,46 +1,46 @@
 Unit Test Scenarios:
 
-Log in / out
-    Entry into text boxes:
-        No username input, valid / invalid password
-        No password input, valid / invalid username
-        Valid username, valid / invalid password
-        SQL injection ’OR 1=1 --  into username, invalid password (sanitizing input?)
-        Input exceeding character limit for database storage
+1. Log in / out 
+    A. Entry into text boxes: 
+        i. No username input, valid / invalid password
+        ii. No password input, valid / invalid username
+        iii. Valid username, valid / invalid password
+        iv. SQL injection ’OR 1=1 --  into username, invalid password (sanitizing input?)
+        v. Input exceeding character limit for database storage
 
-    Execute logout function then use back button in browser (clearing browser cache?)
+    B. Execute logout function then use back button in browser (clearing browser cache?)
 
-    Log in with a browser. Log in with another browser.
-        If logged in with both browsers, log out with one and navigate to restricted page to current access level with the other
+    C. Log in with a browser. Log in with another browser.
+        i. If logged in with both browsers, log out with one and navigate to restricted page to current access level with the other
 
-Registering
-    Pressing SUBMIT multiple times for one form
-    Submitting blank fields
-    Submitting SQL to erroneously edit database
-    Register two accounts with username and password
+2. Registering
+    A. Pressing SUBMIT multiple times for one form
+    B. Submitting blank fields
+    C. Submitting SQL to erroneously edit database
+    D. Register two accounts with username and password
 
-Delete Account
-    Delete one of two accounts that have identical username and password
+3. Delete Account
+    A. Delete one of two accounts that have identical username and password
 
-File Upload
-    Upload format: jpg, obj, docx, pdf, c, php, mp3, wav
-    Upload php file and navigate to it via address bar (is php executed?)
-    Upload very large file and abort midway through
-    Upload very small file ; upload blank file
-    Upload corrupt file and see how it’s displayed
-    Submit form with no file
-    Submit directory to be uploaded
-    Select file to upload, delete file, then submit form with file that no longer exists
+4. File Upload
+    A. Upload format: jpg, obj, docx, pdf, c, php, mp3, wav
+    B. Upload php file and navigate to it via address bar (is php executed?)
+    C. Upload very large file and abort midway through
+    D. Upload very small file ; upload blank file
+    E. Upload corrupt file and see how it’s displayed
+    F. Submit form with no file
+    G. Submit directory to be uploaded
+    H. Select file to upload, delete file, then submit form with file that no longer exists
 
-Account Access Restriction
-    Navigate via URL to page restricted to current access level
-    Navigate via URL to page unrestricted to to current access level
+5. Account Access Restriction
+    A. Navigate via URL to page restricted to current access level
+    B. Navigate via URL to page unrestricted to to current access level
 
-Site Search
-    Enter blank search parameters
-    Enter *, other SQL
-    Enter relevant search parameters
-    Enter nonsensical search parameters
+6. Site Search
+    A. Enter blank search parameters
+    B. Enter *, other SQL
+    C. Enter relevant search parameters
+    D. Enter nonsensical search parameters
 
 
 Regression Testing Plan:
