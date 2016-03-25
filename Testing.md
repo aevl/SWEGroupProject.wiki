@@ -18,7 +18,7 @@ Unit Test Scenarios:
 
     C. Log in with a browser. Log in with another browser.
 
-        i. If logged in with both browsers, log out with one and navigate to restricted page to current access level with the other
+        + If logged in with both browsers, log out with one and navigate to restricted page to current access level with the other
 
 2. Registering
 
