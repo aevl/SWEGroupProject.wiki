@@ -4,15 +4,15 @@ Unit Test Scenarios:
  
     A. Entry into text boxes: 
 
-        i. No username input, valid / invalid password
+        + No username input, valid / invalid password
 
-        ii. No password input, valid / invalid username
+        + No password input, valid / invalid username
 
-        iii. Valid username, valid / invalid password
+        + Valid username, valid / invalid password
 
-        iv. SQL injection ’OR 1=1 --  into username, invalid password (sanitizing input?)
+        + SQL injection ’OR 1=1 --  into username, invalid password (sanitizing input?)
 
-        v. Input exceeding character limit for database storage
+        + Input exceeding character limit for database storage
 
     B. Execute logout function then use back button in browser (clearing browser cache?)
 
