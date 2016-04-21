@@ -13,7 +13,7 @@ Wesley has worked on the database and back end thus far.
 **Audrey Van Leunen**  
 Computer Science  
 Github:aevl  
-Audrey has worked on the Github. 
+Audrey has worked on the UI.
 
 **Chadwick Spradling**   
 Computer Science  
