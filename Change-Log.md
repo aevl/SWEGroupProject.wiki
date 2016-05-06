@@ -4,4 +4,6 @@ Sprint 2 : ERD and DDL reworked for functionality and detail, DDL included expli
 
 Sprint 3: Grader convenience feature added to documentation. Seed data implemented via sql. Edge cases contrived. ERD foreign keys edited to ensure user id is referenced as the primary key. DML for views created. User interface created.
 
-Sprint 4 (current) : Created data visualization. Updated ddl and erd to include proper pks for all tables. 
+Sprint 4: Created data visualization. Updated ddl and erd to include proper pks for all tables.
+
+Sprint 5 (current) : Incorporated data visualization into website. Created stub page for messaging. Unified ui theme site-wide.
