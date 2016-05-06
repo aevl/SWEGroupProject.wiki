@@ -1,1 +1,0 @@
-Includes a demonstration of the site features and use cases:
