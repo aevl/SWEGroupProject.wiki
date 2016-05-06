@@ -1,4 +1,4 @@
-*Glossary of Terms
+Glossary of Terms
 
 ERD – Entity Relationship Diagram, a visual representation of the components of the system and their relationships.
 
@@ -26,4 +26,4 @@ Seed Data - Placeholder information added into a database for testing purposes.
 
 DML - Data Manipulation Language, refers to the language syntax that the database interaction calls are coded in (includes insertion, updation, deletion, and display).
 
-*PK - Primary Key, a field of a table in a database that uniquely identifies an entry in that table.
+PK - Primary Key, a field of a table in a database that uniquely identifies an entry in that table.
